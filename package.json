@@ -1,0 +1,14 @@
+{
+  "name": "tg-assistant",
+  "version": "1.0.0",
+  "description": "Личный ИИ-ассистент в Telegram",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "@anthropic-ai/sdk": "^0.36.0"
+  }
+}
